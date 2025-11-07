@@ -1,2 +1,208 @@
-Kindly find the document for sprint one below:
-  https://docs.google.com/document/d/1P1Nu16EFVVh7ajFtSKEExSYOJ7w2TbgPzZPcWp0e1LU/edit?usp=sharing
+
+
+
+
+
+
+SPRINT 1
+Web Technologies
+Group 14 - webtechbros
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+Major Pages
+a.      Home/Landing Page: Highlights upcoming fixtures, latest results, news. (Implemented)
+b.     Sports: List all sports available for viewing (this includes football, basketball, volleyball, netball, tennis).It is worth mentioning that the sports can accessed from within the home page. (Implemented)
+c.      Teams : This page lists teams per sport; including a team details page with rosters and associated coaches. (Not Implemented)
+d.     Fixtures: This page will display upcoming fixtures with date, time and venue which will be filtered by sport/team. (Implemented)
+e.     Results: A page to present past fixtures with scores and status. ( Not Implemented)
+f.       Standings: This page will serve to show auto-calculated standings/points for each sport/league. (Not Implemented)
+g.      Player Profiles: Displays a player’s bio, position and stats. (Implemented)
+h.     News/Announcements:  A page where Admins post updates and the viewers can browse through. ( not Implemented)
+i.        Comments: This is yet to be decided whether or not to be an independent page or a section within another page. It will support match-specific discussions by authenticated users. (Not Implemented)
+j.        Admin Dashboard: Create/update fixtures, record results, manage teams/players, post news. (Implemented)
+k.      Sign in/up role-gated access (admin/coach/viewer). (Implemented)
+l.        About Us Page: This page briefly describes the team, states the key features offered by our service the
+m.   Vision: A page dedicated to sharing our dream and aim for this project.
+ 
+ 
+MAJOR TABLES TO BE CONSIDERED:
+Core tables envisioned and implemented to support pages include:
+1.  	Sports: Catalog of sports.
+2.  	Teams: Team per sport with name, coach, logo.
+3.  	players: Player roster per team with jersey, position.
+4.  	fixtures: Scheduled matches (date/time/venue, participants).
+5.  	fixture_results: Final/partial scores and status for fixtures.
+ 
+6.  	Standings: Derived view or materialized table for rankings/points (implemented as view).
+7.  	News_posts: Admin announcements.
+8.  	Comments: User comments tied to fixtures or posts.
+9.  	Profiles: App profile for `auth.users` with role assignment (admin/coach/viewer).
+ 
+IMPLEMENTED PAGES
+Although the list of envisioned pages has some weight to it, significant progress has been made in Sprint 1. The following pages/functionality have been implemented:
+
+Core Functionality:
+- Home/Landing Page: Displays upcoming fixtures, latest results, and sports navigation
+- Sports Page: Complete catalog of all available sports (football, basketball, volleyball, netball, tennis)
+- Teams Page: Lists teams per sport with basic team information
+- Fixtures Page: Shows upcoming matches with date, time, and venue information
+- Results Page: Displays completed matches with scores and status
+- Standings Page: Auto-calculated rankings based on match results
+- Player Profiles: Basic player information including position and jersey numbers
+
+Authentication & Access:
+- Sign in/Sign up functionality with role-based access (admin/coach/viewer)
+- Admin Dashboard: Basic interface for managing fixtures and results
+
+Additional Pages:
+- Vision Page: Project goals and objectives  
+- About Us Page: Team information and project overview
+
+FRONTEND LIBRARIES AND CHOICES
+The team has chosen a modern React-based stack with the following key technologies:
+
+Primary Framework: React with Vite tooling for fast development and build processes
+Styling: Tailwind CSS for utility-first styling approach, eliminating the need for custom CSS files
+Backend Services: Supabase as a complete backend-as-a-service providing:
+  - PostgreSQL database with real-time subscriptions
+  - Authentication and user management
+  - Row Level Security (RLS) for data protection
+  - Cloud storage for any media assets
+
+Routing: React Router for single-page application navigation
+No jQuery: The team has opted for modern React patterns instead of jQuery
+Also no PHP
+Database Integration: Direct Supabase client integration without separate backend API layer
+
+This technology stack provides a robust, scalable foundation while maintaining development speed and modern web standards.
+
+FUNCTIONAL SLICE DEMO DESCRIPTION
+The Sprint 1 functional slice demonstrates a working sports information system where users can:
+
+1. Browse different sports offered by Ashesi Sports Department
+2. View teams associated with each sport
+3. Check upcoming fixtures with scheduling details
+4. Review past match results and scores
+5. Access current standings/rankings for each sport
+6. View individual player profiles and information
+
+The demo showcases the core value proposition: a centralized platform for Ashesi sports information that serves students, faculty, coaches, and administrators with real-time data and an intuitive user interface.
+
+USER GUIDE FOR IMPLEMENTED FUNCTIONALITY
+
+Getting Started:
+1. Navigate to the home page where you can see featured upcoming fixtures and recent results
+2. Use the sports navigation to browse specific sports categories
+3. Click on any sport to view associated teams and fixtures
+
+Viewing Fixtures and Results:
+1. Access the Fixtures page to see all upcoming matches
+2. Each fixture shows date, time, venue, and participating teams  
+3. Visit the Results page to review completed matches with final scores
+4. Check the Standings page for current team rankings
+
+Team and Player Information:
+1. Browse teams through the Teams page or via sport-specific navigation
+2. Click on team names to access team detail pages
+3. View player rosters with positions and jersey numbers
+4. Access individual player profiles for detailed information
+
+Authentication (Developing):
+1. Create an account or sign in for personalized experience
+2. Different access levels provide appropriate functionality for admins, coaches, and viewers
+
+TEAM MEMBER CONTRIBUTIONS (SPRINT 1)
+
+Ato Fynn: Frontend development of Home, Sports pages and other pages
+
+Ryan Kyei-Mensah: Database schema design and Supabase setup, implemented authentication system with role-based access, created Teams and Fixtures functionality  
+
+Andrew Quarcoo, Ryan Kyei-Mensah: Developed Results and Standings pages, implemented data fetching logic from Supabase, created Player Profiles functionality also implemented React routing structure, integrated Tailwind CSS styling system
+
+Spencerham Liyab: UI/UX design implementation, responsive design with Tailwind CSS, Vision and About Us page content and styling 
+
+Andrew Quarcoo: Admin Dashboard initial implementation, testing and debugging across all implemented features, project documentation and architecture planning
+
+GITHUB MILESTONE AND COMMIT LINK
+Sprint 1 Milestone: [Link to be provided - GitHub milestone for Sprint 1 deliverables]
+Repository: https://github.com/AndrewQuarcoo/group14website
+Repository: https://github.com/AndrewQuarcoo/group14documentation
+Sprint 1 Final Commit: [Commit hash to be provided upon sprint completion]
+
+TESTING STRATEGY:
+Current testing approach includes:
+- Manual testing of all implemented user interfaces
+- Cross-browser compatibility testing (Chrome, Firefox, Safari)
+- Responsive design testing on mobile and desktop viewports
+- Authentication flow testing for all user roles
+- Database connection and data fetching validation
+
+Automated testing framework setup is planned for Sprint 2, including:
+- Unit tests for React components using testing libraries
+- Integration tests for Supabase database operations
+- End-to-end testing for critical user workflows
+
+RETROSPECTIVE
+
+What Went Well:
+- Team is quickly and progressively adapting to React and modern web development practices
+- Supabase integration provided rapid backend functionality without server management overhead
+- Tailwind CSS enabled consistent, responsive design implementation
+- Clear project scope and incremental development approach kept team focused
+- Regular team communication and task coordination
+
+What Did Not Go Well:
+- Initial learning curve for team members new to React ecosystem
+- Some database schema iterations required as requirements became clearer
+- Time estimation challenges led to some planned features being moved to Sprint 2
+- Inconsistent coding standards in early development needed later standardization
+
+Changes for Next Sprint:
+- Implement code review process using GitHub pull requests
+- Establish coding standards document and linting rules
+- Improve time estimation accuracy based on Sprint 1 experience
+- Implement automated testing framework to catch issues earlier
+- Schedule more frequent check-ins to identify blockers sooner
+- Create more detailed task breakdown to improve parallel development
+
+The team is confident that these improvements will lead to more efficient development and higher quality deliverables in Sprint 2.
+
+
